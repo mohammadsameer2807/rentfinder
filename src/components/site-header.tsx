@@ -9,10 +9,10 @@ export function SiteHeader() {
         </Link>
         <nav aria-label="Main">
           <Link
-            href="/#featured"
+            href="/listings"
             className="font-medium text-slate-700 hover:text-teal-700"
           >
-            Featured homes
+            Browse homes
           </Link>
         </nav>
       </div>
