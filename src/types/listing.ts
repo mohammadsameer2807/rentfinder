@@ -12,5 +12,9 @@ export type Listing = {
   bathrooms: number;
   sizeSqft: number;
   description: string;
+  image: {
+    src: string;
+    alt: string;
+  };
   featured: boolean;
 };

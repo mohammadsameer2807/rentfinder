@@ -1,6 +1,7 @@
 import type { Listing } from "@/types/listing";
 
 // Sample data for this portfolio project. These are not real properties.
+// Photos are from Unsplash and are for illustration only.
 export const listings: Listing[] = [
   {
     id: 1,
@@ -15,6 +16,10 @@ export const listings: Listing[] = [
     sizeSqft: 1150,
     description:
       "A bright corner apartment with a wide balcony, a modular kitchen and covered parking.",
+    image: {
+      src: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1600&q=80",
+      alt: "Bright living and dining room with red armchairs and a large window",
+    },
     featured: true,
   },
   {
@@ -30,6 +35,10 @@ export const listings: Listing[] = [
     sizeSqft: 450,
     description:
       "A furnished studio with a work desk and kitchenette, a short walk from the metro.",
+    image: {
+      src: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600&q=80",
+      alt: "Small living space with a grey sofa, a work desk and many plants",
+    },
     featured: false,
   },
   {
@@ -45,6 +54,10 @@ export const listings: Listing[] = [
     sizeSqft: 3200,
     description:
       "An independent house on a quiet street with a private garden and parking for two cars.",
+    image: {
+      src: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1600&q=80",
+      alt: "White two-storey house with a garden and a swimming pool",
+    },
     featured: true,
   },
   {
@@ -60,6 +73,10 @@ export const listings: Listing[] = [
     sizeSqft: 650,
     description:
       "A recently renovated apartment with large windows and a semi-furnished living room.",
+    image: {
+      src: "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1600&q=80",
+      alt: "Living room with a blue sofa, wooden floor and wide windows",
+    },
     featured: true,
   },
   {
@@ -75,6 +92,10 @@ export const listings: Listing[] = [
     sizeSqft: 1600,
     description:
       "Three similar-sized bedrooms in a gated community with a gym and a play area.",
+    image: {
+      src: "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=1600&q=80",
+      alt: "Open living room with a tan leather sofa and a kitchen behind it",
+    },
     featured: false,
   },
   {
@@ -90,6 +111,10 @@ export const listings: Listing[] = [
     sizeSqft: 380,
     description:
       "A small, well-planned studio on a high floor, close to the promenade and shops.",
+    image: {
+      src: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80",
+      alt: "Yellow armchair beside a floor lamp and framed artwork",
+    },
     featured: false,
   },
   {
@@ -105,6 +130,10 @@ export const listings: Listing[] = [
     sizeSqft: 950,
     description:
       "An airy apartment overlooking the lake, with lift access and round-the-clock security.",
+    image: {
+      src: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1600&q=80",
+      alt: "Spacious living room with beige sofas and large windows",
+    },
     featured: false,
   },
   {
@@ -120,6 +149,10 @@ export const listings: Listing[] = [
     sizeSqft: 1800,
     description:
       "A two-storey house with a terrace and a study room in a calm residential lane.",
+    image: {
+      src: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1600&q=80",
+      alt: "Two-storey wooden house lit up in the evening",
+    },
     featured: false,
   },
 ];

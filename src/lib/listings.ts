@@ -26,3 +26,13 @@ export async function getCities(): Promise<string[]> {
   const cities = listings.map((listing) => listing.city);
   return [...new Set(cities)].sort();
 }
+
+export async function getListingBySlug(
+  slug: string,
+): Promise<Listing | undefined> {
+  return listings.find((listing) => listing.slug === slug);
+}
+
+export async function getListingSlugs(): Promise<string[]> {
+  return listings.map((listing) => listing.slug);
+}
